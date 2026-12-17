@@ -13,11 +13,23 @@
             compatible = "zmk,behavior-macro-two-param";
             #binding-cells = <2>;
             bindings =
+                <&macro_press>,
                 <&macro_param_1to1 &kp MACRO_PLACEHOLDER &macro_param_2to1 &mo MACRO_PLACEHOLDER>,
                 <&macro_pause_for_release>,
+                <&macro_release>,
                 <&macro_param_1to1 &kp MACRO_PLACEHOLDER &macro_param_2to1 &mo MACRO_PLACEHOLDER>;
 
             label = "LAYER_MOD";
+        };
+    };
+
+    combos {
+        compatible = "zmk,combos";
+
+        artsey_m {
+            bindings = <&kp M>;
+            key-positions = <19 20 21>;
+            layers = <3>;
         };
     };
 
@@ -72,6 +84,15 @@
 &kp LEFT_SHIFT    &trans    &trans  &trans    &trans    &trans       &kp MINUS  &kp EQUAL  &kp LBKT   &kp RBKT        &kp BSLH         &kp GRAVE
 &kp LEFT_CONTROL  &trans    &trans  &trans    &trans    &trans       &kp UNDER  &kp PLUS   &kp PIPE   &kp LEFT_BRACE  &kp RIGHT_BRACE  &kp TILDE
                                     &trans    &trans    &trans       &trans     &trans     &trans
+            >;
+        };
+
+        artsey_layer_right {
+            bindings = <
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+                        &trans  &trans  &trans    &trans  &trans  &trans
             >;
         };
     };
