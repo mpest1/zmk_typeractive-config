@@ -90,6 +90,7 @@
         pipe {
             bindings = <&kp PIPE>;
             key-positions = <26 27>;
+            layers = <0>;
         };
 
         lbrkt {
