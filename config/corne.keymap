@@ -233,6 +233,8 @@
 &none        &none  &none  &none  &none  &none    &none  &none  &none  &none  &none  &none
                            &none  &none  &none    &none  &none  &none
             >;
+
+            label = "artsey";
         };
     };
 
