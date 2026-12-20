@@ -345,10 +345,10 @@
 
         artsey_layer_left {
             bindings = <
-&none  &none  &none  &none  &none  &none    &none  &none  &none  &none  &none  &bootloader
-&none  &kp S  &kp T  &kp R  &kp A  &none    &none  &none  &none  &none  &none  &none
-&none  &kp O  &kp I  &kp Y  &kp E  &none    &none  &none  &none  &none  &none  &none
-                     &none  &none  &none    &none  &none  &none
+&none  &none  &none  &none  &none  &none    &none   &none  &none   &none  &none  &bootloader
+&none  &kp S  &kp T  &kp R  &kp A  &none    &none   &none  &none   &none  &none  &none
+&none  &kp O  &kp I  &kp Y  &kp E  &none    &none   &none  &none   &none  &none  &none
+                     &none  &none  &none    &trans  &none  &trans
             >;
 
             label = "artsey";
