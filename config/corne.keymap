@@ -26,8 +26,8 @@
             layers = <0>;
         };
 
-        backslash {
-            bindings = <&kp BACKSLASH>;
+        hash {
+            bindings = <&kp HASH>;
             key-positions = <21 22>;
             layers = <0>;
         };
@@ -282,6 +282,12 @@
             bindings = <&kp COMMA>;
             key-positions = <26 16>;
             layers = <3>;
+        };
+
+        backslash {
+            bindings = <&kp BACKSLASH>;
+            key-positions = <33 34>;
+            layers = <0>;
         };
     };
 
